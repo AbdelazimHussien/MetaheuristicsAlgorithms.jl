@@ -403,10 +403,6 @@ function LSHADE_cnEpSin(objfun, lb::Vector{Float64}, ub::Vector{Float64}, npop::
 
 end
 
-function LSHADE_cnEpSin(problem::OptimizationProblem, npop::Integer=30, max_iter::Integer=1000)
-    return LSHADE_cnEpSin(npop, max_iter, problem.lb, problem.ub, problem.dim, problem.objfun)
-end
-
 function LSHADE_cnEpSin(problem::OptimizationProblem, npop::Integer=30, max_iter::Integer=1000)#::OptimizationResult
     return LSHADE_cnEpSin(problem.objfun, problem.lb, problem.ub, npop, max_iter)
 end
